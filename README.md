@@ -1,5 +1,9 @@
 # THE LANTERN LEDGER — No. 32
 
+![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/qaz19qpl/lantern-ledger-shopfront-20261224/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/qaz19qpl/lantern-ledger-shopfront-20261224/reward.svg)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-f5b942)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
 [![Python + Pillow](https://img.shields.io/badge/Python-Pillow-3776ab)](https://python-pillow.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
