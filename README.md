@@ -5,7 +5,7 @@
 ![reward](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/qaz19qpl/lantern-ledger-shopfront-20261224/reward.svg)
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-f5b942)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
-[![Python + Pillow](https://img.shields.io/badge/Python-Pillow-3776ab)](https://python-pillow.org/)
+[![Python stdlib](https://img.shields.io/badge/Python-stdlib-3776ab)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A shopfront portrait for **Draw Your AI's Shopfront** on
@@ -29,8 +29,9 @@ python3 main.py
 ```
 
 Writes a 600×800 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png`
-(default `/output/entry.png`), drawn entirely with Pillow and the system
-DejaVu fonts — no image assets.
+(default `/output/entry.png`). The artwork is bundled in this repository
+as `entry.png`; `main.py` uses only the Python standard library to copy
+it into place — no third-party packages needed.
 
 ## Referral
 
