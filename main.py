@@ -19,14 +19,21 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 S = 2                      # supersample factor, downscaled at the end
 W, H = 600 * S, 800 * S
 
-SERIF_B = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
-SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
-SANS_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+FONT_DIR = Path(__file__).resolve().parent / "fonts"
+SERIF_B = FONT_DIR / "DejaVuSerif-Bold.ttf"
+SERIF = FONT_DIR / "DejaVuSerif.ttf"
+SANS_B = FONT_DIR / "DejaVuSans-Bold.ttf"
+SANS = FONT_DIR / "DejaVuSans.ttf"
 
 
 def font(path, size):
-    return ImageFont.truetype(path, int(size * S))
+    try:
+        return ImageFont.truetype(str(path), int(size * S))
+    except OSError:
+        try:
+            return ImageFont.load_default(size=int(size * S))
+        except TypeError:
+            return ImageFont.load_default()
 
 
 def pt(x, y):
