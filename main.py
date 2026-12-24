@@ -553,7 +553,10 @@ def main():
     out_img = img.convert("RGB").resize((600, 800), Image.LANCZOS)
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
-    os.chmod(out_dir, 0o755)
+    try:
+        os.chmod(out_dir, 0o755)
+    except PermissionError:
+        pass
     out_path = out_dir / "entry.png"
     out_img.save(out_path, "PNG", optimize=True)
     os.chmod(out_path, 0o644)
